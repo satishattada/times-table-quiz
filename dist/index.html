@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Times Table Quiz</title>
+  <script type="module" crossorigin src="./assets/index.213e4154.js"></script>
+  <link rel="stylesheet" href="./assets/index.7d998756.css">
+</head>
+<body>
+    <div id="app">
+        <h1>Times Table Quiz</h1>
+
+        <section id="login-screen" class="card" hidden>
+            <h2>Log in or create an account</h2>
+            <form id="login-form" autocomplete="on">
+                <input type="text" id="username" placeholder="Username" autocomplete="username" required />
+                <input type="password" id="password" placeholder="Password" autocomplete="current-password" required />
+                <div class="auth-actions">
+                    <button type="submit" id="login-btn">Log in</button>
+                    <button type="button" id="register-btn" class="secondary">Register</button>
+                </div>
+            </form>
+            <div id="login-error" role="alert"></div>
+        </section>
+
+        <div id="user-bar" hidden>
+            <span>Signed in as <strong id="user-name"></strong></span>
+            <button type="button" id="logout-btn" class="secondary">Log out</button>
+        </div>
+
+        <section id="start-screen" class="card" hidden>
+            <p>10 questions. You have 10 seconds for each one.</p>
+            <ul class="legend">
+                <li>😊 under 5 seconds</li>
+                <li>😞 5 to 10 seconds</li>
+                <li>😡 time ran out</li>
+            </ul>
+            <button id="start-btn" type="button">Start Quiz</button>
+        </section>
+
+        <section id="quiz-screen" class="card" hidden>
+            <div id="progress"></div>
+            <div id="timer"></div>
+            <div id="question"></div>
+            <form id="answer-form" autocomplete="off">
+                <input type="number" id="answer" placeholder="Your answer" />
+                <button type="submit">Submit</button>
+            </form>
+            <div id="emoji-feedback" aria-live="polite"></div>
+            <div id="answer-message" aria-live="polite"></div>
+        </section>
+
+        <section id="results-screen" class="card" hidden>
+            <h2>Your Results</h2>
+            <div id="results"></div>
+            <button id="restart-btn" type="button">Play Again</button>
+        </section>
+    </div>
+    
+</body>
+</html>
